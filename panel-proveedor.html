@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetCare — Panel del proveedor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" /><link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="provider-page">
+    <aside class="provider-sidebar">
+      <a class="brand brand--light" href="./panel-proveedor.html"><span class="brand-mark">PC</span><span>PetCare</span></a>
+      <nav><a class="sidebar-link sidebar-link--active" href="./panel-proveedor.html">Solicitudes</a><a class="sidebar-link" href="./disponibilidad.html">Disponibilidad</a><a class="sidebar-link" href="./perfil-proveedor.html">Perfil público</a></nav>
+      <a class="sidebar-link" href="./login.html">Cerrar sesión</a>
+    </aside>
+    <main class="provider-main">
+      <section class="page-heading"><div><p class="eyebrow">Clínica Huellas</p><h1 class="page-title">Solicitudes recibidas</h1><p>Revisa la información antes de aceptar o rechazar.</p></div><div class="stat-chips"><span class="status status--pending">2 pendientes</span><span class="status status--accepted">8 aceptadas</span></div></section>
+      <div class="tabs"><button class="tab tab--active">Todas</button><button class="tab">Pendientes</button><button class="tab">Aceptadas</button><button class="tab">Rechazadas</button></div>
+      <section class="request-list">
+        <article class="request-row request-row--provider"><div><span class="request-id" data-request-id>PC-2406</span><h2 data-request-contact>Laura Martínez</h2><p data-request-service>Consulta general</p></div><div><span class="row-label">Fecha solicitada</span><strong data-request-date>18 oct. · 10:30</strong></div><div><span class="row-label">Estado</span><span class="status status--pending" data-request-status>Pendiente</span></div><a class="button button--secondary button-link" href="./detalle-solicitud-proveedor.html">Revisar</a></article>
+        <article class="request-row request-row--provider"><div><span class="request-id">PC-2405</span><h2>Andrés Gómez</h2><p>Vacunación</p></div><div><span class="row-label">Fecha solicitada</span><strong>19 oct. · 09:00</strong></div><div><span class="row-label">Estado</span><span class="status status--pending">Pendiente</span></div><a class="button button--secondary button-link" href="./detalle-solicitud-proveedor.html">Revisar</a></article>
+        <article class="request-row request-row--provider"><div><span class="request-id">PC-2404</span><h2>Carolina Rodríguez</h2><p>Control preventivo</p></div><div><span class="row-label">Fecha solicitada</span><strong>20 oct. · 15:30</strong></div><div><span class="row-label">Estado</span><span class="status status--accepted">Aceptada</span></div><a class="button button--secondary button-link" href="./detalle-solicitud-proveedor.html">Ver</a></article>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>

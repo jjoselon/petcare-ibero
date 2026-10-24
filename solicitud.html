@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetCare — Crear solicitud</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" /><link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header"><div class="header-content"><a class="brand" href="./index.html"><span class="brand-mark">PC</span><span>PetCare</span></a><nav class="desktop-nav"><a class="nav-link" href="./index.html">Proveedores</a><a class="nav-link" href="./mis-solicitudes.html">Mis solicitudes</a></nav><div class="avatar">LM</div></div></header>
+    <main>
+      <a class="back-link" href="./detalle-proveedor.html">← Volver a Clínica Huellas</a>
+      <div class="request-layout">
+        <section class="form-card">
+          <p class="eyebrow">Clínica Huellas</p><h1 class="page-title">Crear solicitud</h1><p class="form-intro">Indica cuándo necesitas el servicio y cómo podemos contactarte.</p>
+          <div class="form-grid">
+            <label class="form-field form-field--full"><span>Servicio</span><select><option>Consulta veterinaria</option><option>Vacunación</option><option>Control preventivo</option></select></label>
+            <label class="form-field"><span>Fecha</span><input type="date" value="2026-10-18" /></label>
+            <label class="form-field"><span>Hora</span><select><option>10:30</option><option>16:00</option></select></label>
+            <label class="form-field form-field--full"><span>Notas para el proveedor</span><textarea>Necesito una consulta general y orientación sobre vacunación.</textarea><small>Describe brevemente lo que necesitas.</small></label>
+            <label class="form-field"><span>Nombre de contacto</span><input value="Laura Martínez" /></label>
+            <label class="form-field"><span>Teléfono</span><input value="300 123 4567" /></label>
+          </div>
+        </section>
+        <aside class="order-summary"><p class="eyebrow">Resumen</p><h2>Consulta veterinaria</h2><dl><div><dt>Proveedor</dt><dd>Clínica Huellas</dd></div><div><dt>Fecha y hora</dt><dd>18 oct. · 10:30</dd></div><div><dt>Ubicación</dt><dd>Chapinero, Bogotá</dd></div><div><dt>Tarifa referencial</dt><dd>$45.000 COP</dd></div></dl><a class="button button--primary button--full button-link" data-action="create-request" href="./confirmacion.html">Confirmar solicitud</a><p class="helper-text">No se realizará ningún pago en línea.</p></aside>
+      </div>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>

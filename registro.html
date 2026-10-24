@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetCare — Crear cuenta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="simple-page">
+    <header class="simple-header"><a class="brand" href="./login.html"><span class="brand-mark">PC</span><span>PetCare</span></a><a class="text-link" href="./login.html">Ya tengo cuenta</a></header>
+    <main class="narrow-main">
+      <section class="form-card">
+        <p class="eyebrow">Registro</p><h1 class="page-title">Crea tu cuenta</h1><p class="form-intro">Completa los datos básicos y elige cómo usarás PetCare.</p>
+        <div class="role-selector"><label class="role-option role-option--active"><input checked name="rol" type="radio" /><strong>Propietario</strong><span>Necesito servicios</span></label><label class="role-option"><input name="rol" type="radio" /><strong>Proveedor</strong><span>Ofrezco servicios</span></label></div>
+        <div class="form-grid">
+          <label class="form-field"><span>Nombre completo</span><input placeholder="Laura Martínez" /></label>
+          <label class="form-field"><span>Correo electrónico</span><input type="email" placeholder="nombre@email.com" /></label>
+          <label class="form-field"><span>Contraseña</span><input type="password" placeholder="Mínimo 8 caracteres" /></label>
+          <label class="form-field"><span>Confirmar contraseña</span><input type="password" placeholder="Repite la contraseña" /></label>
+        </div>
+        <label class="check-row"><input type="checkbox" /> Acepto la política de tratamiento de datos personales.</label>
+        <a class="button button--primary button--full button-link" href="./index.html">Crear cuenta</a>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>

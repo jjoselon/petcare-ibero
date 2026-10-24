@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetCare — Mis solicitudes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" /><link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header"><div class="header-content"><a class="brand" href="./index.html"><span class="brand-mark">PC</span><span>PetCare</span></a><nav class="desktop-nav"><a class="nav-link" href="./index.html">Proveedores</a><a class="nav-link nav-link--active" href="./mis-solicitudes.html">Mis solicitudes</a></nav><div class="avatar">LM</div></div></header>
+    <main>
+      <section class="page-heading"><div><p class="eyebrow">Seguimiento</p><h1 class="page-title">Mis solicitudes</h1><p>Consulta el estado y los datos principales de cada solicitud.</p></div><a class="button button--primary button-link" href="./index.html">Nueva solicitud</a></section>
+      <div class="tabs"><button class="tab tab--active">Todas</button><button class="tab">Pendientes</button><button class="tab">Aceptadas</button><button class="tab">Rechazadas</button></div>
+      <section class="request-list">
+        <article class="request-row"><div><span class="request-id" data-request-id>PC-2406</span><h2 data-request-provider>Clínica Huellas</h2><p data-request-service>Consulta veterinaria</p></div><div><span class="row-label">Fecha</span><strong data-request-date>18 oct. · 10:30</strong></div><div><span class="row-label">Estado</span><span class="status status--pending" data-request-status>Pendiente</span></div><a class="text-link" href="./confirmacion.html">Ver detalle →</a></article>
+        <article class="request-row"><div><span class="request-id">PC-2398</span><h2>VetCare Norte</h2><p>Vacunación</p></div><div><span class="row-label">Fecha</span><strong>10 oct. · 09:00</strong></div><div><span class="row-label">Estado</span><span class="status status--accepted">Aceptada</span></div><a class="text-link" href="#">Ver detalle →</a></article>
+        <article class="request-row"><div><span class="request-id">PC-2387</span><h2>Paseos de Luna</h2><p>Paseo</p></div><div><span class="row-label">Fecha</span><strong>04 oct. · 16:00</strong></div><div><span class="row-label">Estado</span><span class="status status--rejected">Rechazada</span></div><a class="text-link" href="#">Ver detalle →</a></article>
+      </section>
+    </main>
+    <nav class="mobile-nav"><a class="mobile-nav__item" href="./index.html">Buscar</a><a class="mobile-nav__item mobile-nav__item--active" href="./mis-solicitudes.html">Solicitudes</a><a class="mobile-nav__item" href="./login.html">Salir</a></nav>
+    <script src="./app.js"></script>
+  </body>
+</html>

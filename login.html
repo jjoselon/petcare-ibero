@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetCare — Iniciar sesión</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="auth-page">
+    <main class="auth-layout">
+      <section class="auth-brand-panel">
+        <a class="brand brand--light" href="./index.html"><span class="brand-mark">PC</span><span>PetCare</span></a>
+        <div>
+          <p class="eyebrow eyebrow--light">Servicios para mascotas</p>
+          <h1>El cuidado correcto, más cerca.</h1>
+          <p>Encuentra proveedores o administra tus servicios desde una experiencia simple y confiable.</p>
+        </div>
+        <span class="auth-caption">MVP · Propietarios y proveedores</span>
+      </section>
+      <section class="auth-form-panel">
+        <div class="auth-form">
+          <p class="eyebrow">Bienvenido</p>
+          <h2>Inicia sesión</h2>
+          <p class="form-intro">Selecciona el tipo de cuenta para continuar.</p>
+          <div class="role-selector">
+            <label class="role-option role-option--active"><input checked name="rol" type="radio" /><strong>Propietario</strong><span>Buscar y solicitar</span></label>
+            <label class="role-option"><input name="rol" type="radio" /><strong>Proveedor</strong><span>Publicar y responder</span></label>
+          </div>
+          <label class="form-field"><span>Correo electrónico</span><input type="email" value="laura@email.com" /></label>
+          <label class="form-field"><span>Contraseña</span><input type="password" value="petcare123" /></label>
+          <div class="form-meta"><label><input type="checkbox" /> Recordarme</label><a href="#">Recuperar contraseña</a></div>
+          <a class="button button--primary button--full button-link" href="./index.html">Ingresar como propietario</a>
+          <a class="button button--secondary button--full button-link auth-secondary-action" href="./panel-proveedor.html">Ingresar como proveedor</a>
+          <p class="form-footer">¿No tienes cuenta? <a href="./registro.html">Crear cuenta</a></p>
+        </div>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>

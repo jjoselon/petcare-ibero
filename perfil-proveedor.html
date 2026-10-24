@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetCare — Perfil del proveedor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" /><link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="provider-page">
+    <aside class="provider-sidebar"><a class="brand brand--light" href="./panel-proveedor.html"><span class="brand-mark">PC</span><span>PetCare</span></a><nav><a class="sidebar-link" href="./panel-proveedor.html">Solicitudes</a><a class="sidebar-link" href="./disponibilidad.html">Disponibilidad</a><a class="sidebar-link sidebar-link--active" href="./perfil-proveedor.html">Perfil público</a></nav><a class="sidebar-link" href="./login.html">Cerrar sesión</a></aside>
+    <main class="provider-main">
+      <section class="page-heading"><div><p class="eyebrow">Configuración</p><h1 class="page-title">Perfil público</h1><p>Esta información será visible para los propietarios.</p></div><span class="status status--pending">80% completo</span></section>
+      <section class="form-card">
+        <div class="form-grid">
+          <label class="form-field"><span>Nombre comercial</span><input value="Clínica Huellas" /></label>
+          <label class="form-field"><span>Categoría</span><select><option>Veterinaria</option><option>Peluquería</option><option>Paseo</option></select></label>
+          <label class="form-field form-field--full"><span>Descripción</span><textarea>Atención preventiva, vacunación y consultas generales para perros y gatos.</textarea></label>
+          <label class="form-field"><span>Tarifa base</span><input value="$45.000 COP" /></label>
+          <label class="form-field"><span>Teléfono</span><input value="601 555 0190" /></label>
+          <label class="form-field"><span>Correo</span><input value="contacto@huellas.co" /></label>
+          <label class="form-field"><span>WhatsApp</span><input value="300 555 0190" /></label>
+          <label class="form-field form-field--full"><span>Ubicación</span><input value="Chapinero, Bogotá" /></label>
+          <label class="form-field form-field--full"><span>Servicios ofrecidos</span><select multiple><option selected>Consulta general</option><option selected>Vacunación</option><option>Control preventivo</option></select></label>
+        </div>
+        <button class="button button--primary" data-save-feedback="Perfil guardado correctamente." type="button">Guardar cambios</button>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>

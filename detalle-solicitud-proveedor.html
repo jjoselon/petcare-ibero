@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PetCare — Solicitud PC-2406</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" /><link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="provider-page">
+    <aside class="provider-sidebar"><a class="brand brand--light" href="./panel-proveedor.html"><span class="brand-mark">PC</span><span>PetCare</span></a><nav><a class="sidebar-link sidebar-link--active" href="./panel-proveedor.html">Solicitudes</a><a class="sidebar-link" href="./disponibilidad.html">Disponibilidad</a><a class="sidebar-link" href="./perfil-proveedor.html">Perfil público</a></nav><a class="sidebar-link" href="./login.html">Cerrar sesión</a></aside>
+    <main class="provider-main">
+      <a class="back-link" href="./panel-proveedor.html">← Volver a solicitudes</a>
+      <div class="request-detail-layout">
+        <section>
+          <div class="page-heading"><div><span class="request-id" data-request-id>PC-2406</span><h1 class="page-title" data-request-service>Consulta veterinaria</h1></div><span class="status status--pending" data-request-status>Pendiente</span></div>
+          <article class="content-card"><span class="row-label">Propietaria</span><h2 data-request-contact>Laura Martínez</h2><div class="contact-grid"><p><strong>Fecha:</strong> <span data-request-date>18 oct. 2026 · 10:30</span></p><p><strong>Teléfono:</strong> <span data-request-phone>300 123 4567</span></p><p><strong>Correo:</strong> laura@email.com</p></div></article>
+          <article class="content-card"><span class="row-label">Notas de la propietaria</span><p data-request-notes>Necesito una consulta general y orientación sobre vacunación.</p></article>
+        </section>
+        <aside class="decision-card"><p class="eyebrow">Responder</p><h2>Gestionar solicitud</h2><p>Laura recibirá una notificación con el nuevo estado.</p><a class="button button--primary button--full button-link" data-set-request-status="Aceptada" href="./panel-proveedor.html">Aceptar solicitud</a><a class="button button--danger button--full button-link" data-set-request-status="Rechazada" href="./panel-proveedor.html">Rechazar solicitud</a><a class="text-link text-link--center" href="./panel-proveedor.html">Volver sin cambios</a></aside>
+      </div>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
