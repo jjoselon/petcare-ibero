@@ -1,6 +1,6 @@
 # Maquetación estática de PetCare
 
-Versión inicial de la interfaz elaborada únicamente con HTML y CSS.
+Prototipo final elaborado con HTML, CSS y JavaScript, sin backend.
 
 ## Pantallas
 
@@ -31,11 +31,18 @@ La maqueta cubre los flujos principales del propietario y del proveedor definido
 `app.js` utiliza `localStorage` para:
 
 - Restaurar valores de inputs, selects, textareas, checkboxes y radios.
-- Guardar la solicitud `PC-2406`.
+- Guardar varias solicitudes con identificadores independientes y asociarlas a la clínica elegida.
 - Mostrar los datos ingresados en confirmación, seguimiento y panel del proveedor.
 - Persistir los estados pendiente, aceptada y rechazada.
-- Conservar el perfil público y la disponibilidad del proveedor.
+- Conservar el borrador, el perfil público y la disponibilidad por clínica.
 
 Los datos permanecen guardados en el navegador hasta que se elimine el almacenamiento local.
 
-Es una maqueta visual sin JavaScript ni conexión a datos.
+## Prueba de búsqueda y seguimiento
+
+1. En `index.html`, comprueba que se muestran tres proveedores. Busca «VetCare» o elige **Usaquén, Bogotá**: el contador debe quedar en uno. Quita el filtro con **×** y comprueba que vuelven las tres tarjetas. El rango de hasta $50.000 muestra dos clínicas con las tarifas iniciales; **Disponible hoy** muestra solo las que aún tienen horario publicado para el día.
+2. Abre **VetCare Norte** y crea una solicitud en un día laborable futuro a las 10:00. Abre **Animal Center** y repite. En cada formulario, comprueba que el resumen muestra su propia clínica. Anota ambos IDs.
+3. Entra como proveedor y selecciona **VetCare Norte** en **Clínica de demostración**. En **Pendientes** debe aparecer su ID, no el de Animal Center. Acepta la solicitud y comprueba que pasa a **Aceptadas**.
+4. Cambia a **Animal Center**, rechaza su solicitud y comprueba que pasa a **Rechazadas**. Vuelve al rol propietario: **Mis solicitudes** debe mostrar cada ID en la pestaña correspondiente, incluso después de recargar.
+
+El selector de clínica simula el acceso del proveedor: no hay cuentas reales ni permisos de servidor. Prueba ambos roles en el mismo navegador y origen (misma URL base).
